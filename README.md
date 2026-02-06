@@ -1,2 +1,2 @@
 # maratona-filmes
-Prova
+Prova de Fundamentos de informática relacionado ao GitHub
